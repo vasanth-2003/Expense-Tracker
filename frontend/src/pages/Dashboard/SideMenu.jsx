@@ -1,6 +1,6 @@
 import { LuLayoutDashboard, LuWallet, LuTrendingUp, LuLogOut } from "react-icons/lu";
 import { Link, useLocation } from "react-router-dom";
-import {Usercontext} from "../../context/Usercontenx";
+
 
 
 const SideMenu = ({ username }) => {
